@@ -27,6 +27,8 @@ jobs:
       max_parallel: 2
       fetch_depth: 0
       affected_tests: true
+      # npm caller: an exact node_modules cache hit skips npm ci.
+      cache_node_modules: true
       # Playwright e2e stays out of CI on purpose (browsers and demos), as before.
       commands: |
         npm run build && npm run typecheck
