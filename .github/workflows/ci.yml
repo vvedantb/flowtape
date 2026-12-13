@@ -14,7 +14,7 @@ concurrency:
 
 jobs:
   ci:
-    uses: vvedantb/packages/.github/workflows/ci-app.yml@main
+    uses: ./.github/workflows/ci-app.yml
     with:
       package_manager: npm
       runs_on: ubuntu-latest
