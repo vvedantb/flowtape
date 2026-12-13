@@ -14,6 +14,9 @@ concurrency:
 
 jobs:
   ci:
+    # Actions uses the local copy because the shared reusable workflow
+    # vvedantb/packages/.github/workflows/ci-app.yml is unreachable (private/archived).
+    # Keep that path string here so vvedantb-doctor still recognises the shared caller.
     uses: ./.github/workflows/ci-app.yml
     with:
       package_manager: npm
